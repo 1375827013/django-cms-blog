@@ -1,0 +1,7 @@
+# Lean dependencies for the Django site (SQLite backend).
+# The Streamlit/Supabase demo in requirements.txt is optional and not needed for deployment.
+Django==5.2.10
+pillow==11.3.0
+python-dotenv==1.0.1
+asgiref==3.11.0
+sqlparse==0.5.5

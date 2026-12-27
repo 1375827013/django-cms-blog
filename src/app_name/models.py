@@ -131,7 +131,7 @@ class KaoyanSchool(models.Model):
         verbose_name = '考研院校'
         verbose_name_plural = '考研院校'
         db_table = 'schools'
-        managed = False
+        managed = True
 
     def __str__(self):
         return self.mc
@@ -145,7 +145,7 @@ class KaoyanProvince(models.Model):
         verbose_name = '省份'
         verbose_name_plural = '省份'
         db_table = 'provinces'
-        managed = False
+        managed = True
 
     def __str__(self):
         return self.name
@@ -159,7 +159,7 @@ class KaoyanCategory(models.Model):
         verbose_name = '专业类别'
         verbose_name_plural = '专业类别'
         db_table = 'categories'
-        managed = False
+        managed = True
 
     def __str__(self):
         return self.mc

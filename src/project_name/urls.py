@@ -4,7 +4,6 @@ from django.conf import settings
 from django.conf.urls.static import static
 from django.views.generic import TemplateView
 from django.views.generic import RedirectView
-from . import views
 
 urlpatterns = [
     path('', RedirectView.as_view(url='app_name/', permanent=False)),
@@ -12,8 +11,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('app_name/', include('app_name.urls')),
     path('accounts/', include('django.contrib.auth.urls')),
-    path('deploy/', views.deploy_webhook, name='deploy'),
-    path('create-admin/', views.create_admin_view, name='create_admin'),
 ]
 
 
